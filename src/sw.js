@@ -1,4 +1,4 @@
-const cacheName = "2026-11-05 00:00";
+const cacheName = "2026-12-05 00:00";
 const urlsToCache = [
   "/cv-npr/index.js",
   "/cv-npr/img/before.webp",
@@ -8,11 +8,11 @@ const urlsToCache = [
   "/cv-npr/img/cat-64.webp",
   "/cv-npr/img/castle-64.webp",
   "/cv-npr/favicon/favicon.svg",
-  "https://cdn.jsdelivr.net/npm/wasm-feature-detect@1.9.0/dist/umd/index.min.js",
+  "https://cdn.jsdelivr.net/npm/wasm-feature-detect@1.10.1/dist/umd/index.min.js",
 ];
 
 importScripts(
-  "https://cdn.jsdelivr.net/npm/wasm-feature-detect@1.9.0/dist/umd/index.min.js",
+  "https://cdn.jsdelivr.net/npm/wasm-feature-detect@1.10.1/dist/umd/index.min.js",
 );
 
 async function getOpenCVPath() {
