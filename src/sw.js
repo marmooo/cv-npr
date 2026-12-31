@@ -1,4 +1,4 @@
-const cacheName = "2026-12-05 00:00";
+const cacheName = "2027-01-01 00:00";
 const urlsToCache = [
   "/cv-npr/index.js",
   "/cv-npr/img/before.webp",
